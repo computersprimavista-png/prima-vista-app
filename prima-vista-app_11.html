@@ -1121,7 +1121,7 @@ body.light-mode{--lg1:#1d4ed8;--lg2:#7c3aed;--lg3:#be185d;--lg4:#b45309;}
 <script>
 
 // ─── SECURE GOOGLE SHEETS SYNC (token login + offline queue) ───
-const GS_URL = ''https://script.google.com/macros/s/AKfycbzGstsaBM0UyqvMkHSq6IQJ0LSORNvrlKIvZJaphzhJ-KX0WbtPaKnHu8JxOZ8kxQyjdQ/exec';   // <- Apps Script "Web app" URL (see Code.gs)
+const GS_URL = 'https://script.google.com/macros/s/AKfycbzGstsaBM0UyqvMkHSq6IQJ0LSORNvrlKIvZJaphzhJ-KX0WbtPaKnHu8JxOZ8kxQyjdQ/exec';   // <- Apps Script "Web app" URL (see Code.gs)
 let gsEnabled = true, gsToken = null, gsFlushing = false;
 let gsQueue = JSON.parse(localStorage.getItem('pvc_queue') || '[]');
 function saveQueue(){ localStorage.setItem('pvc_queue', JSON.stringify(gsQueue)); }
